@@ -1,0 +1,29 @@
+{
+  "name": "social-links-profile-main",
+  "version": "1.0.0",
+  "description": "solution for social links profile challenge from frontendmentor.io",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ChauShunWai/social-links-profile-main.git"
+  },
+  "keywords": [],
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/ChauShunWai/social-links-profile-main/issues"
+  },
+  "homepage": "https://github.com/ChauShunWai/social-links-profile-main#readme",
+  "devDependencies": {
+    "vite": "^8.4.2"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}

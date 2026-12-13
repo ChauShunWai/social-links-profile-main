@@ -24,7 +24,6 @@ export default defineConfig([
       eslintPluginBetterTailwindcss.configs.recommended,
     ],
     rules: {
-      "html/require-closing-tags": ["error", { selfClosing: "always" }],
       "better-tailwindcss/enforce-consistent-line-wrapping": "off",
     },
     languageOptions: {

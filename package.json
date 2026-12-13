@@ -8,10 +8,10 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "format:write": "prettier --write ./src",
-    "format:check": "prettier --check ./src",
-    "lint:fix": "eslint --fix ./src",
-    "lint": "eslint ./src"
+    "format:write": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint:fix": "eslint --fix .",
+    "lint": "eslint ."
   },
   "repository": {
     "type": "git",

@@ -1,13 +1,17 @@
 import css from "@eslint/css";
-import { defineConfig } from "eslint/config";
+import { defineConfig, includeIgnoreFile } from "eslint/config";
 import eslintParserHTML from "@html-eslint/parser";
 import eslintPluginBetterTailwindcss from "eslint-plugin-better-tailwindcss";
+import { fileURLToPath } from "node:url";
 import html from "@html-eslint/eslint-plugin";
 import prettier from "eslint-config-prettier/flat";
 import { tailwind4 } from "tailwind-csstree";
 
+const gitignorePath = fileURLToPath(new URL(".gitignore", import.meta.url));
+
 /** @type {import("eslint").Linter.Config[]} */
 export default defineConfig([
+  includeIgnoreFile(gitignorePath, { gitignoreResolution: true }),
   {
     settings: {
       "better-tailwindcss": {

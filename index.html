@@ -20,35 +20,31 @@
     <link rel="stylesheet" href="./src/css/style.css">
   </head>
   <body
-    class="grid h-screen items-center bg-primary-950 p-6 text-center
+    class="grid min-h-screen items-center bg-primary-950 p-6 text-center
       font-[Inter,system-ui] text-sm/normal tracking-normal text-primary-50
-      supports-[height:100dvh]:h-dvh"
+      supports-[min-height:100dvh]:min-h-dvh"
   >
     <main>
       <article
         class="mx-auto max-w-[384px] rounded-xl bg-primary-900 p-6 md:p-10"
       >
-        <figure>
-          <picture>
-            <source
-              srcset="./src/assets/images/avatar-klaus.avif"
-              type="image/avif"
-            >
-            <source
-              srcset="./src/assets/images/avatar-klaus.webp"
-              type="image/webp"
-            >
-            <img
-              src="./src/assets/images/avatar-klaus.jpg"
-              alt=""
-              class="mx-auto mb-6 size-22 rounded-full"
-            >
-          </picture>
+        <picture>
+          <source
+            srcset="./src/assets/images/avatar-klaus.avif"
+            type="image/avif"
+          >
+          <source
+            srcset="./src/assets/images/avatar-klaus.webp"
+            type="image/webp"
+          >
+          <img
+            src="./src/assets/images/avatar-klaus.jpg"
+            alt=""
+            class="mx-auto mb-6 size-22 rounded-full"
+          >
+        </picture>
 
-          <figcaption class="text-2xl/normal font-semibold">
-            Chau Klaus Shun Wai
-          </figcaption>
-        </figure>
+        <h1 class="text-2xl/normal font-semibold">Chau Klaus Shun Wai</h1>
 
         <div class="mt-1 font-bold text-accent">Kowloon, Hong Kong</div>
 
@@ -66,9 +62,9 @@
           <a href="https://www.frontendmentor.io/profile/ChauShunWai"
             >Frontend Mentor</a
           >
-          <a aria-disabled="true">LinkedIn</a>
-          <a aria-disabled="true">Twitter</a>
-          <a aria-disabled="true">Instagram</a>
+          <div aria-disabled="true">LinkedIn</div>
+          <div aria-disabled="true">Twitter</div>
+          <div aria-disabled="true">Instagram</div>
         </nav>
       </article>
     </main>

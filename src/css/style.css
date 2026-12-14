@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@import "./fonts.css";
+
+@theme {
+  --color-primary-50: #fafafa;
+  --color-primary-100: #f3f6f3;
+  --color-primary-200: #e1eae1;
+  --color-primary-300: #d0dcd0;
+  --color-primary-400: #98b398;
+  --color-primary-500: #688368;
+  --color-primary-600: #496449;
+  --color-primary-700: #384d38;
+  --color-primary-800: #242d24;
+  --color-primary-900: #151e15;
+  --color-primary-950: #070d07;
+
+  --color-accent: #c1bf4a;
+}

@@ -16,51 +16,67 @@
 
     <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
     <link rel="stylesheet" href="./src/css/style.css">
-
-    <style>
-      .attribution {
-        font-size: 0.6875rem;
-        text-align: center;
-      }
-      .attribution a {
-        color: hsl(228, 45%, 44%);
-      }
-    </style>
   </head>
-  <body>
+  <body
+    class="grid h-screen items-center bg-primary-950 p-6 text-center
+      font-[Inter,system-ui] text-sm/normal tracking-normal text-primary-50
+      supports-[height:100dvh]:h-dvh"
+  >
     <main>
-      <figure>
-        <picture>
-          <source
-            srcset="./src/assets/images/avatar-klaus.avif"
-            type="image/avif"
+      <article
+        class="mx-auto max-w-[384px] rounded-xl bg-primary-900 p-6 md:p-10"
+      >
+        <figure>
+          <picture>
+            <source
+              srcset="./src/assets/images/avatar-klaus.avif"
+              type="image/avif"
+            >
+            <source
+              srcset="./src/assets/images/avatar-klaus.webp"
+              type="image/webp"
+            >
+            <img
+              src="./src/assets/images/avatar-klaus.jpg"
+              alt=""
+              class="mx-auto mb-6 size-22 rounded-full"
+            >
+          </picture>
+
+          <figcaption class="text-2xl/normal font-semibold">
+            Chau Klaus Shun Wai
+          </figcaption>
+        </figure>
+
+        <div class="mt-1 font-bold text-accent">Kowloon, Hong Kong</div>
+
+        <div class="my-6">"Front-end developer and avid reader."</div>
+
+        <nav
+          class="grid gap-4 font-bold *:rounded-lg *:bg-primary-800 *:p-3
+            *:text-primary-300 *:transition-colors *:duration-600 *:ease-out
+            *:hover:bg-accent *:hover:text-primary-950
+            *:aria-disabled:cursor-not-allowed *:aria-disabled:bg-primary-950
+            *:aria-disabled:text-primary-700 *:aria-disabled:line-through"
+        >
+          <a href="https://github.com/ChauShunWai">GitHub</a>
+          <a href="https://www.frontendmentor.io/profile/ChauShunWai"
+            >Frontend Mentor</a
           >
-          <source
-            srcset="./src/assets/images/avatar-klaus.webp"
-            type="image/webp"
-          >
-          <img src="./src/assets/images/avatar-klaus.jpg" alt="">
-        </picture>
-
-        <figcaption>Chau Klaus Shun Wai</figcaption>
-      </figure>
-
-      <div>London, United Kingdom</div>
-      <div>"Front-end developer and avid reader."</div>
-
-      <nav>
-        <a href="">GitHub</a>
-        <a href="">Frontend Mentor</a>
-        <a href="">LinkedIn</a>
-        <a href="">Twitter</a>
-        <a href="">Instagram</a>
-      </nav>
+          <a aria-disabled="true">LinkedIn</a>
+          <a aria-disabled="true">Twitter</a>
+          <a aria-disabled="true">Instagram</a>
+        </nav>
+      </article>
     </main>
 
-    <footer class="attribution">
+    <footer
+      class="absolute bottom-2 left-0 w-full text-center font-[initial]
+        text-[0.6875rem] [&>a]:text-[hsl(228,45%,44%)]"
+    >
       Challenge by
       <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
-      Coded by <a href="#">Your Name Here</a>.
+      Coded by <a href="https://github.com/ChauShunWai">Chau Klaus Shun Wai</a>.
     </footer>
   </body>
 </html>
